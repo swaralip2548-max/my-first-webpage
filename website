@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+    <style>
+        /* Basic styling to make the page look clean */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            background-color: #2c3e50;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My First Website</h1>
+        <p>Built from scratch using HTML and CSS</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! This is my very first webpage. I am learning how to structure content with HTML and style it with CSS.</p>
+        </section>
+
+        <section id="projects">
+            <h2>My Goals</h2>
+            <ul>
+                <li>Master HTML structure</li>
+                <li>Style layouts with CSS</li>
+                <li>Add interactivity with JavaScript</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Say Hello</h2>
+            <p>Click the button below to test a simple interactive message:</p>
+            <button onclick="alert('Thanks for visiting my first website!')">Click Me!</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My First Website. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
